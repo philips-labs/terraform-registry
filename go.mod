@@ -1,6 +1,6 @@
 module terraform-registry
 
-go 1.24.0
+go 1.25.0
 
 require (
 	github.com/ProtonMail/go-crypto v1.3.0
@@ -20,7 +20,7 @@ require (
 	golang.org/x/crypto v0.45.0 // indirect
 	golang.org/x/net v0.47.0 // indirect
 	golang.org/x/sys v0.38.0 // indirect
-	golang.org/x/text v0.31.0 // indirect
+	golang.org/x/text v0.39.0 // indirect
 	golang.org/x/time v0.11.0 // indirect
 )
 
